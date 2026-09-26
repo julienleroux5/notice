@@ -17,8 +17,9 @@ format:
         \usepackage{tabularx}
         \usepackage{tabularray}
         \usepackage{longtable}
-        \usepackage{newcomputermodern}
         \let\circledR\relax
+        \let\circledS\relax
+        \usepackage{newcomputermodern}
         \onehalfspacing
         \counterwithin{figure}{section}
         \counterwithin{table}{section}
@@ -45,7 +46,7 @@ author:
 - name: Julien Le Roux
 affiliation: Université Paris-Est-Créteil
 keywords: "pandoc, r markdown, knitr"
-date: "04 05 2026"
+date: "26 09 2026"
 geometry: margin=1in
 fontsize: 11pt
 # spacing: double
@@ -73,10 +74,6 @@ nocite: '@*'
 
 
 
-
-
-
-
 \pagenumbering{gobble}
 
 \newpage
@@ -98,10 +95,6 @@ nocite: '@*'
 \fancyhead[CO,CE]{Curriculum Vitae}
 
 # 1. Curriculum Vitae
-
-
-
-
 
 
 
@@ -159,7 +152,6 @@ julien.le-roux@u-pec.fr
 & Allocataire de recherche et moniteur\\
 & Thèse : « \emph{Mécanisme de formation des nitrosamines et sous-produits halogénés lors de la chloramination de contaminants organiques azotés émergents} » | \small Direction : Jean-Philippe \textsc{Croué} \& Hervé \textsc{Gallard}\\
 &\\
-&\\
 
 
 2011-2012 & Attaché Temporaire d’Enseignement et de Recherche (ATER) à l’\textbf{ENSI Poitiers}, France\\
@@ -188,15 +180,12 @@ Thématiques de recherche :
 Depuis 2017 & Co-responsable du master en apprentissage \textsc{Analyse et Assurance Qualité} de la Faculté des Sciences et Technologie de l'\textbf{Université Paris-Est Créteil}. Organisation du passage de la formation sur 2 années à partir de 2020.\\
 &\\
 
-2022 & Titulaire de la prime individuelle RIPEC.
+2026 & Habilitation à Diriger des Recherches – \textbf{Université Paris-Est Créteil}\\
+& Soutenue le 9 juillet 2026 : « \emph{Caractérisation de la diversité et du comportement des micropolluants dans les systèmes d'assainissement et en milieu urbain} » \\
 &\\
 
 \end{longtblr}
 ```
-
-
-
-
 
 \FloatBarrier
 \newpage
@@ -264,6 +253,10 @@ caractérisation des mécanismes d’élimination par spectrométrie de masse ha
 
 2025-2028 & Participation à l'ANR JCJC (AAPG 2025) \emph{AerEau} : « \emph{Analysis of contaminants in aerosols produced using non-potable water and associated risks of exposure} », portée par A. \textsc{Simons}. 346 k€.\\
 
+2026-2029 & Participation à l'ANR JCJC (AAPG 2026) \emph{ANTIFUN} : « \emph{} », portée par T. \textsc{}.  k€.\\
+
+2026-2029 & Participation à l'ANR JCJC (AAPG 2026) \emph{Urbiplast} : « \emph{} », portée par R. \textsc{Tramoy}.  k€.\\
+
 }
 
 ## 2.2 Encadrements
@@ -281,7 +274,6 @@ Européenne)\\
 2026-2028 & Sylvain \textsc{Faixo}, \textbf{post-doctorant de l'Université Paris-Est Créteil}, projet de recherche avec SUEZ\\
   & \small\emph{Traitement des micropolluants dans les eaux usées : étude de l'efficacité de procédés et de caractérisation des mécanismes d'élimination par spectrométrie de masse haute résolution}\\
 }
-
 
 ### Doctorants
 
@@ -374,6 +366,10 @@ Européenne)\\
 2024 & \textbf{Jeshica \textsc{Thiraimaran}}, Licence 3 Chimie Université Paris-Est Créteil, 2 mois. \small\emph{Faisabilité de l’évaluation de la part de réutilisation indirecte des eaux usées dans la production d’eau potable en France}\\
 
 2025 & \textbf{Lilou \textsc{Chret}}, Licence 3 Chimie-Biologie Université Paris-Est Créteil, 2 mois. \small\emph{Analyse de micropolluants organiques dans des matrices complexes} | Encadrement avec Emilie Caupos\\
+
+2026 & \textbf{Chaimae \textsc{Saihi}}, Master 2, 6 mois. \small\emph{} | Encadrement avec Ravo Ravaozafindrasoa\\
+
+2026 & \textbf{Selyan \textsc{Boudahmane}}, , 3 mois. \small\emph{}\\
 }
 
 ### Stage doctoral
@@ -385,77 +381,91 @@ Européenne)\\
 
 ### Animations scientifiques
 
--   Membre du Comité Scientifique du Leesu depuis 2020, co-animateur d'une des trois thématiques de recherche du laboratoire « Innovations pour la gestion durable de l'eau et de la ville » (organisation de réunions régulières de chercheurs du laboratoire, proposition de séminaires)
+- Membre du Comité Scientifique du Leesu depuis 2020, co-animateur d'une des trois thématiques de recherche du laboratoire « Innovations pour la gestion durable de l'eau et de la ville » (organisation de réunions régulières de chercheurs du laboratoire, proposition de séminaires)
 
--   Gestion du [site internet du laboratoire](https://www.leesu.fr) depuis 2015 (encore épaulé par l'ancien gestionnaire, aujourd'hui retraité) : publication/mise à jour d'articles, gestion du système de contenus, gestion/maintenance du serveur informatique. J'ai notamment entamé une refonte graphique du site, avec sa modernisation (adaptation aux différents formats d'écrans portables).
+- Gestion du [site internet du laboratoire](https://www.leesu.fr) depuis 2015 (encore épaulé par l'ancien gestionnaire, aujourd'hui retraité) : publication/mise à jour d'articles, gestion du système de contenus, gestion/maintenance du serveur informatique. J'ai notamment entamé une refonte graphique du site, avec sa modernisation (adaptation aux différents formats d'écrans portables).
 
--   Programme de recherche OPUR : co-animation d'un thème de recherche (R2) de la 5^e^ phase du programme OPUR (2019-2023), et portage de deux actions. Co-animation d'un thème de recherche (R1) de la [6^e^ phase du programme (2024-2029)](https://www.leesu.fr/opur/opur6-2024-2029) et membre du Comité de Coordination du programme. J'ai également pris en charge les aspects liés à la communication et au [site web](https://www.leesu.fr/opur), avec également une refonte graphique intégrale.
+- Programme de recherche OPUR : co-animation d'un thème de recherche (R2) de la 5^e^ phase du programme OPUR (2019-2023), et portage de deux actions. Co-animation d'un thème de recherche (R1) de la [6^e^ phase du programme (2024-2029)](https://www.leesu.fr/opur/opur6-2024-2029) et membre du Comité de Coordination du programme. J'ai également pris en charge les aspects liés à la communication et au [site web](https://www.leesu.fr/opur), avec également une refonte graphique intégrale.
 
--   Co-animateur de l'Axe 2 ("Regarder autrement les eaux de surface") du programme [MeSeine Innovation](#0) (2022-2025) porté par le SIAAP.
+- Co-animateur de l'Axe 2 ("Regarder autrement les eaux de surface") du programme [MeSeine Innovation](#0) (2022-2025) porté par le SIAAP.
 
--   Membre du comité de pilotage de l'[Observatoire de la Ville](https://inneauvation.fr/decouvrir-inneauvation/observatoires-environnementaux/observatoire-ville-1) (SIAAP) depuis sa création en 2021.
+- Membre du comité de pilotage de l'[Observatoire de la Ville](https://inneauvation.fr/decouvrir-inneauvation/observatoires-environnementaux/observatoire-ville-1) (SIAAP) depuis sa création en 2021.
 
--   Participation à un réseau de recherche : membre du réseau européen NORMAN depuis 2019, dédié à l'analyse et au suivi des micropolluants dans l'environnement (réseau qui organise des essais interlaboratoires à l'échelle européenne, et coordonne plusieurs actions/activités scientifiques/groupes de travail). Participation à plusieurs essais interlaboratoires liés à l'analyse non-ciblée par HRMS.
+- Participation à un réseau de recherche : membre du réseau européen NORMAN depuis 2019, dédié à l'analyse et au suivi des micropolluants dans l'environnement (réseau qui organise des essais interlaboratoires à l'échelle européenne, et coordonne plusieurs actions/activités scientifiques/groupes de travail). Participation à plusieurs essais interlaboratoires liés à l'analyse non-ciblée par HRMS.
 
--   Membre du comité scientifique d'[Hésiode Environnement](https://www.hesiode-environnement.fr/) depuis 2025.
+- Membre du comité scientifique d'[Hésiode Environnement](https://www.hesiode-environnement.fr/) depuis 2025.
+
+- Membre du comité scientifique de l'OSU Efluve depuis 2026.
 
 ### Organisation de colloques
 
--   Vice-président de l'Association de Professionnels du Traitement des Eaux et des Nuisances (APTEN Poitiers), organisant tous les deux ans le colloque Journées Information Eaux à Poitiers (500 participants). Membre du comité de sélection scientifique depuis 2018.
+- Membre du bureau de l'Association de Professionnels du Traitement des Eaux et des Nuisances (APTEN Poitiers), organisant tous les deux ans le colloque Journées Information Eaux à Poitiers (500 participants). Membre du comité de sélection scientifique depuis 2018.
 
--   Membre du comité de pilotage des Journées Scientifiques de l'Environnement, colloque annuel organisé par l'UPEC (OSU-EFLUVE) et le département du Val-de-Marne. Elaboration du programme et animation (2019-2024).
+- Membre du comité de pilotage des Journées Scientifiques de l'Environnement, colloque annuel organisé par l'UPEC (OSU-EFLUVE) et le département du Val-de-Marne. Elaboration du programme et animation (2019-2026).
 
--   Membre du comité scientifique du congrès international du GRUTTEE 2024 (Bordeaux).
+- Membre du comité scientifique du congrès international du GRUTTEE 2024 (Bordeaux) et 2026 (Marseille).
 
 ### Comités de suivi de thèse, jurys et expertise
 
 #### Comités de suivi
 
--   **Kevin [Rocco]{.smallcaps}**, « *Stratégies analytiques innovantes pour étudier le devenir des pesticides dans les hydrosystèmes* » -- INRAE/Université de Lyon -- 2019-2022
+- **Kevin [Rocco]{.smallcaps}**, « *Stratégies analytiques innovantes pour étudier le devenir des pesticides dans les hydrosystèmes* » -- INRAE/Université de Lyon -- 2019-2022
 
--   **Karlien [Dejaeger]{.smallcaps}**, « *Risk assessment related to disinfection byproducts formation in drinking water* » -- Université de Ghent et Université de Lille -- 2020-2023
+- **Karlien [Dejaeger]{.smallcaps}**, « *Risk assessment related to disinfection byproducts formation in drinking water* » -- Université de Ghent et Université de Lille -- 2020-2023
 
--   **Tom [Ducrocq]{.smallcaps}**, « *Stratégies d'analyses pour l'exploration de la contamination organique des -sédiments de rivières* » -- INRAE/Université de Lyon -- 2021-2024
+- **Tom [Ducrocq]{.smallcaps}**, « *Stratégies d'analyses pour l'exploration de la contamination organique des -sédiments de rivières* » -- INRAE/Université de Lyon -- 2021-2024
 
--   **Mounir [Ayadi]{.smallcaps}**, « *Traitements d'affinage pour le stockage des eaux usées domestiques épurées en vue d'une valorisation en agriculture : Développement d'un traitement d'affinage associant filtration membranaire et couplage UV/chlore pour la réutilisation des eaux usées* » -- Université de Poitiers -- 2022-2025
+- **Mounir [Ayadi]{.smallcaps}**, « *Traitements d'affinage pour le stockage des eaux usées domestiques épurées en vue d'une valorisation en agriculture : Développement d'un traitement d'affinage associant filtration membranaire et couplage UV/chlore pour la réutilisation des eaux usées* » -- Université de Poitiers -- 2022-2025
 
--   **Armand [Poirier]{.smallcaps}**, « *Usage de la spectroscopie de fluorescence in situ et à haute fréquence pour le suivi de la matière organique dans la file eau et la file boue des STEU : mise en oeuvre d'un outils d'aide à la gestion des procédés* » -- Université Paris-Est Créteil -- 2023-2026
+- **Armand [Poirier]{.smallcaps}**, « *Usage de la spectroscopie de fluorescence in situ et à haute fréquence pour le suivi de la matière organique dans la file eau et la file boue des STEU : mise en oeuvre d'un outils d'aide à la gestion des procédés* » -- Université Paris-Est Créteil -- 2023-2026
 
--   **Isabelle [André]{.smallcaps}**, « *Développement de cartes de contrôle multivariées pour le suivi de la qualité des rejets urbains par approche échantillonnage passif et analyses non-ciblées* » -- Ecole Nationale Supérieure de Chimie de Rennes -- 2024-2027
+- **Isabelle [André]{.smallcaps}**, « *Développement de cartes de contrôle multivariées pour le suivi de la qualité des rejets urbains par approche échantillonnage passif et analyses non-ciblées* » -- Ecole Nationale Supérieure de Chimie de Rennes -- 2024-2027
 
--   **Pierre [Verdieu]{.smallcaps}**, « *Application du plasma froid pour la décontamination chimique et microbiologique des eaux usées* » -- Université de Limoges -- 2024-2027
+- **Pierre [Verdieu]{.smallcaps}**, « *Application du plasma froid pour la décontamination chimique et microbiologique des eaux usées* » -- Université de Limoges -- 2024-2027
 
--   **Ye [Geng]{.smallcaps}**, « *Understanding the ecodynamic of emerging contaminants into the aquatic environment: focus on transformation products* » -- Université de Bordeaux -- 2024-2028
+- **Ye [Geng]{.smallcaps}**, « *Understanding the ecodynamic of emerging contaminants into the aquatic environment: focus on transformation products* » -- Université de Bordeaux -- 2024-2028
 
-#### Jurys de thèse (examinateur)
+- **Johan [Pierre]{.smallcaps}**, « *Apports de la spectrométrie de masse haute résolution pour l’étude de l’écodynamique des pesticides et de leurs produits de transformation : application au compartiment atmosphérique* » -- Université de Bordeaux -- 2025-2028
 
--   **Rayana [Manasfi]{.smallcaps}**, « *Uptake of organic micropollutants by vegetable crops irrigated by reclaimed wastewater: Analytical developments to conduct field studies* » -- laboratoire Hydrosciences de l'Université de Montpellier -- soutenue le 24/11/2020
+- **Martin [Gabard]{.smallcaps}**, « *Contribution des PMT à l'Exposome aquatique : Diagnostic et traitement de la ressource en eau destinée à la consommation humaine* » -- Université de Montpellier -- 2025-2029
 
--   **Martin [Maréchal]{.smallcaps}**, « *Caractérisation de la pollution particulaire dans les piscines couvertes à usage collectif* » -- CSTB / Aix-Marseille Université -- soutenue le 22/03/2023
+#### Jurys de thèse
 
--   **Mohamad [Shalak]{.smallcaps}**, « *Développement de méthodes innovantes pour la caractérisation de la matière organique et de ses produits de transformation dans les filières de potabilisation* » -- Université de Lille -- soutenue le 19/11/2025
+##### examinateur
 
--   **Solenne [Reverbel]{.smallcaps}**, « *Apport de la spectrométrie de masse haute résolution pour l'étude des produits de transformation des contaminants émergents* » -- Université de Bordeaux -- soutenue le 09/12/2025
+- **Rayana [Manasfi]{.smallcaps}**, « *Uptake of organic micropollutants by vegetable crops irrigated by reclaimed wastewater: Analytical developments to conduct field studies* » -- laboratoire Hydrosciences de l'Université de Montpellier -- soutenue le 24/11/2020
 
--   **Eloi [Marilleau]{.smallcaps}**, « *Evaluation et validation de concepts de caractérisation de micropolluants organiques en matrices alimentaires et environnementales par le couplage chromatographie liquide-spectrométrie de masse haute résolution* » -- Ecole Nationale Supérieure de Chimie de Rennes -- soutenue le 19/12/2025
+- **Martin [Maréchal]{.smallcaps}**, « *Caractérisation de la pollution particulaire dans les piscines couvertes à usage collectif* » -- CSTB / Aix-Marseille Université -- soutenue le 22/03/2023
+
+- **Mohamad [Shalak]{.smallcaps}**, « *Développement de méthodes innovantes pour la caractérisation de la matière organique et de ses produits de transformation dans les filières de potabilisation* » -- Université de Lille -- soutenue le 19/11/2025
+
+- **Solenne [Reverbel]{.smallcaps}**, « *Apport de la spectrométrie de masse haute résolution pour l'étude des produits de transformation des contaminants émergents* » -- Université de Bordeaux -- soutenue le 09/12/2025
+
+- **Eloi [Marilleau]{.smallcaps}**, « *Evaluation et validation de concepts de caractérisation de micropolluants organiques en matrices alimentaires et environnementales par le couplage chromatographie liquide-spectrométrie de masse haute résolution* » -- Ecole Nationale Supérieure de Chimie de Rennes -- soutenue le 19/12/2025
+
+##### Rapporteur
+
+- **Isaac [Osei Safo]{.smallcaps}**, «  » -- Université de Lille -- soutenue le /11/2026
 
 #### Comités de sélection - évaluation - expertise
 
--   Membre du comité de sélection de l'appel à projets Water Research Foundation RFP #4499 - Determine the Relative Importance and Contribution of Anthropogenic and Natural Sources of Nitrosamine Precursors (2013)
+- Membre du comité de sélection de l'appel à projets Water Research Foundation RFP #4499 - Determine the Relative Importance and Contribution of Anthropogenic and Natural Sources of Nitrosamine Precursors (2013)
 
--   Evaluation d'un projet ANR JCJC en deuxième phase de l'AAPG 2021 dans le volet "CE45 : Mathématiques et sciences du numérique pour la biologie et la santé"
+- Evaluation d'un projet ANR JCJC en deuxième phase de l'AAPG 2021 dans le volet "CE45 : Mathématiques et sciences du numérique pour la biologie et la santé"
 
--   Evaluation d'un projet de recherche ANR JCJC de l'AAPG 2022 dans le volet "CE19 : Technologies pour la santé"
+- Evaluation d'un projet de recherche ANR JCJC de l'AAPG 2022 dans le volet "CE19 : Technologies pour la santé"
 
--   Membre du jury du prix de thèse 2022 de l'Association Scientifique et Technique pour l'Eau et l'Environnement (ASTEE).
+- Membre du jury du prix de thèse 2022 de l'Association Scientifique et Technique pour l'Eau et l'Environnement (ASTEE).
 
--   Membre de comités de sélection de recrutement d'enseignants-chercheurs (MCF section 35 FST UPEC 2020, MCF section 35 IUT UPEC 2020, MCF section 62 Université Gustave Eiffel 2020, MCF section 32 Université de Limoges 2021)
+- Membre de comités de sélection de recrutement d'enseignants-chercheurs (MCF section 35 FST UPEC 2020, MCF section 35 IUT UPEC 2020, MCF section 62 Université Gustave Eiffel 2020, MCF section 32 Université de Limoges 2021)
 
--   Evaluation de plusieurs dossiers RIPEC 2022 et 2023
+- Evaluation de plusieurs dossiers RIPEC 2022 et 2023
 
--   Evaluation d'un projet de thèse CIFRE 2025
+- Evaluation d'un projet de thèse CIFRE 2025
 
--   Evaluation d'un projet de recherche Région Adour-Garonne 2026
+- Evaluation d'un projet de recherche Région Adour-Garonne 2026
+
+- Evaluation de projets CIE Canada 2026
 
 #### Dissémination
 

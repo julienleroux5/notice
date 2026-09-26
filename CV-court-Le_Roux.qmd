@@ -1,0 +1,86 @@
+---
+format:
+  # html:
+  #   theme: cosmo
+  #   keep-md: true
+  #   keep-tex: true
+  #   tbl-colwidths: auto
+  pdf:
+    include-in-header:
+      text: |
+        \addtokomafont{disposition}{\rmfamily}
+        \usepackage{placeins}
+        \usepackage{fancyhdr}
+        \usepackage{setspace}
+        \usepackage{chngcntr}
+        \usepackage{microtype}
+        \usepackage{tabularx}
+        \usepackage{tabularray}
+        \usepackage{longtable}
+        \usepackage{newcomputermodern}
+        \onehalfspacing
+        \counterwithin{figure}{section}
+        \counterwithin{table}{section}
+    include-before-body:
+      - columns.tex
+editor: visual
+output: 
+  pdf_document:
+    citation_package: natbib
+    keep_tex: true
+    fig_caption: true
+    number_sections: true
+    latex_engine: pdflatex
+    pandoc_args: [
+       "--filter", "pandoc-citeproc"
+     ]
+lang: fr
+filters: 
+  - multibib.lua
+  - parse-latex
+    # template: svm-latex-cv.tex
+keywords: "pandoc, r markdown, knitr"
+geometry: margin=1in
+fontsize: 11pt
+# spacing: double
+csl: american-chemical-society-b.csl
+link-citations: true
+---
+
+---
+bibliography:
+  papersint: papers-int.bib
+  papersnat: papers-nat.bib 
+  comintorale: com-int-orale.bib 
+  comintaff: com-int-aff.bib 
+  comnatorale: com-nat-orale.bib 
+  comnataff: com-nat-aff.bib 
+  chap: chapters.bib 
+  data: datasets.bib 
+---
+
+---
+nocite: '@*'
+---
+
+```{r global_options, include=FALSE}
+knitr::opts_chunk$set(fig.path = 'figures/',
+                      echo = FALSE, warning = FALSE, message = FALSE)
+```
+
+\pagenumbering{gobble}
+
+\newpage
+\pagestyle{fancy}
+\fancyhead[LE,RO]{}
+\fancyhead[LO,RE]{}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\pagenumbering{arabic}
+
+\newpage
+\fancyhead[CO,CE]{Curriculum Vitae}
+
+```{r child = 'curriculum.qmd'}
+```
